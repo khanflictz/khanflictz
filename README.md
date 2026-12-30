@@ -8,16 +8,16 @@
 $ kubectl describe khan
 Name:        khan
 Namespace:   devsecops
-Labels:      cloud=aws,azure   iac=terraform   runs-on=kubernetes
+Labels:      cloud=aws,azure  iac=terraform
 Status:      Running
 Conditions:
   Ready             True
   StillLearning     True
   KnowsEverything   False
 Events:
-  Normal    Scheduled   moved from mechanical engineering to DevSecOps
-  Normal    Pulled      got AI models running on a normal laptop
-  Warning   BackOff     restarted a few times, learned something each time
+  Normal    Scheduled   swapped gears for clusters
+  Normal    Pulled      AI models, onto a laptop
+  Warning   BackOff     fell over, got back up
 ```
 
 Hey, thanks for stopping by 👋
@@ -61,13 +61,13 @@ Fieldnotes watches your photos and videos for you, on your own Mac, and lets you
 <br>
 
 ```text
- _                                         _  _
-| |_  _ __   __ _  _ __   ___   ___  _ __ (_)| |__    ___  _ __
-| __|| '__| / _` || '_ \ / __| / __|| '__|| || '_ \  / _ \| '__|
-| |_ | |   | (_| || | | |\__ \| (__ | |   | || |_) ||  __/| |
- \__||_|    \__,_||_| |_||___/ \___||_|   |_||_.__/  \___||_|
+                  _  _
+ ___   ___  _ __ (_)| |__    ___
+/ __| / __|| '__|| || '_ \  / _ \
+\__ \| (__ | |   | || |_) ||  __/
+|___/ \___||_|   |_||_.__/  \___|
 
-  [ voice note ] --> ||.|:||.:|| --> [ words you can read ]
+  [ voice note ] ->  ||.|:||.:||  -> [ words ]
 ```
 
 ### 🎙️ [Local Audio Transcriber](https://github.com/khanflictz/local-audio-transcriber): for the seven-minute voice note
@@ -107,7 +107,7 @@ None of these are perfect, so each project has an honest list of what it can't d
 | |_ | (_) || (_) || || |_) || (_) | >  <
  \__| \___/  \___/ |_||_.__/  \___/ /_/\_\
 
-  code -> build -> scan -> test -> deploy -> watch -> sleep well
+  code -> build -> scan -> test -> ship -> sleep
 ```
 
 ### 🧰 What I use
