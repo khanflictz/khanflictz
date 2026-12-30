@@ -5,33 +5,137 @@
 |   <| | | | (_| | | | |
 |_|\_\_| |_|\__,_|_| |_|
 
-$ kubectl get khan
-NAME   STATUS    ROLE             RESTARTS
-khan   Running   still-learning   a few
+$ kubectl describe khan
+Name:        khan
+Namespace:   devsecops
+Labels:      cloud=aws,azure   iac=terraform   runs-on=kubernetes
+Status:      Running
+Conditions:
+  Ready             True
+  StillLearning     True
+  KnowsEverything   False
+Events:
+  Normal    Scheduled   moved from mechanical engineering to DevSecOps
+  Normal    Pulled      got AI models running on a normal laptop
+  Warning   BackOff     restarted a few times, learned something each time
 ```
 
 Hey, thanks for stopping by 👋
 
-I studied mechanical engineering and then found my way into DevSecOps. These days I like Kubernetes, automation, and getting AI models to run on a normal laptop with no cloud involved.
+I studied mechanical engineering and then found my way into DevSecOps. By day I like boring, reliable infrastructure: Kubernetes, AWS, Terraform, and pipelines that catch problems before people do. For fun, I build apps that run AI on my own Mac, with no cloud and no monthly bill.
 
-### 🔧 Things I'm working on
+<br>
 
-🎞️ **[Fieldnotes AI](https://github.com/khanflictz/fieldnotes-ai)**<br>
-Search your own photos and videos in plain words, like "sunset over the hills". It can also cut clips to the beat of a song. Everything stays on your Mac.
+```text
+  __  _        _      _                _
+ / _|(_)  ___ | |  __| | _ __    ___  | |_   ___  ___
+| |_ | | / _ \| | / _` || '_ \  / _ \ | __| / _ \/ __|
+|  _|| ||  __/| || (_| || | | || (_) || |_ |  __/\__ \
+|_|  |_| \___||_| \__,_||_| |_| \___/  \__| \___||___/
 
-🎙️ **[Local Audio Transcriber](https://github.com/khanflictz/local-audio-transcriber)**<br>
-Drop in a voice note, get the text and an English translation. It also tells you which lines it isn't sure about.
+  "where is that one sunset video?"  ->  found it
+```
+
+### 🎞️ [Fieldnotes](https://github.com/khanflictz/fieldnotes-ai): find the video you know you took
+
+You know the feeling. There are thousands of videos on your phone, you remember the *exact* moment, and you still scroll for twenty minutes.
+
+Fieldnotes watches your photos and videos for you, on your own Mac, and lets you search them the way you'd describe them to a friend.
+
+<img src="images/search.png" alt="Searching for sunset over the hills in Fieldnotes" width="100%">
+
+**What you can do with it**
+
+- 🔎 **Search in plain words:** "sunset over the hills", "city at night", "waves".
+- 💬 **Find what somebody said**, and jump to that second of the clip.
+- 🎵 **Give it a song and get a rough cut.** It listens for the beat and the big moments, picks clips, and lines up the cuts.
+- 🎬 **Finish it in DaVinci Resolve.** It hands over a real timeline you can keep editing.
+- 🤖 **Let an AI assistant help you pick clips**, through a small local server.
+
+**Why I like it:** the AI runs on your Mac, so your family videos don't have to be uploaded for a computer to understand them. And when it isn't sure what was said, it tells you instead of making something up with a straight face.
+
+<img src="images/music-video.png" alt="A song split into sections, with video clips matched to it" width="100%">
+
+<sub>These screenshots use computer-drawn demo clips.</sub>
+
+<br>
+
+```text
+ _                                         _  _
+| |_  _ __   __ _  _ __   ___   ___  _ __ (_)| |__    ___  _ __
+| __|| '__| / _` || '_ \ / __| / __|| '__|| || '_ \  / _ \| '__|
+| |_ | |   | (_| || | | |\__ \| (__ | |   | || |_) ||  __/| |
+ \__||_|    \__,_||_| |_||___/ \___||_|   |_||_.__/  \___||_|
+
+  [ voice note ] --> ||.|:||.:|| --> [ words you can read ]
+```
+
+### 🎙️ [Local Audio Transcriber](https://github.com/khanflictz/local-audio-transcriber): for the seven-minute voice note
+
+Somebody sends you a long voice note. You're in a meeting, or it's half in another language, or you just need that one address they said at the end.
+
+Drop the file in and you get the words, plus an English translation right next to them.
+
+<img src="images/transcriber.png" alt="A French recording with its English translation beside it" width="100%">
+
+**What makes it different from a typical online transcriber**
+
+| The usual problem | What this does |
+|---|---|
+| You upload a private conversation | It stays on your Mac |
+| You pay by the minute or hit a limit | Free, with no minute limit |
+| Wrong words look just as sure as right ones | It marks the lines you should double-check |
+| You get a translation and lose the original | Both, side by side |
+| You can never find that one recording again | Search every transcript you've made |
+
+It opens most audio and video files, and saves to PDF, Word, text or subtitles.
+
+<sub>The recording in the picture is a computer voice.</sub>
+
+<br>
 
 🌱 **Coming next:** a local chat app, a live transcription demo, and a small iOS workout app.
 
-They aren't perfect, so each one has a list of what it can't do yet.
+None of these are perfect, so each project has an honest list of what it can't do yet.
+
+<br>
+
+```text
+ _                  _  _
+| |_   ___    ___  | || |__    ___  __  __
+| __| / _ \  / _ \ | || '_ \  / _ \ \ \/ /
+| |_ | (_) || (_) || || |_) || (_) | >  <
+ \__| \___/  \___/ |_||_.__/  \___/ /_/\_\
+
+  code -> build -> scan -> test -> deploy -> watch -> sleep well
+```
 
 ### 🧰 What I use
 
-`Kubernetes` `Linux` `Containers` `CI/CD` `GitHub Actions` `Python` `Swift` `SQLite` `llama.cpp` `whisper.cpp`
+| | |
+|---|---|
+| ☁️ **Cloud** | AWS (EKS, ECS, Fargate, EC2, VPC, IAM, KMS) · Azure |
+| ☸️ **Containers** | Kubernetes · Docker · Helm |
+| 🏗️ **Infrastructure as code** | Terraform · CloudFormation · AWS CDK · Ansible |
+| 🚀 **CI/CD and GitOps** | GitHub Actions · Jenkins · Argo CD · Harness · TeamCity · Nexus |
+| 🔐 **Security** | Trivy · SonarQube · GuardDuty · AWS Config · HashiCorp Vault · Gitleaks · CodeQL |
+| 📈 **Monitoring** | Prometheus · Grafana · OpenTelemetry · CloudWatch · ELK · Splunk |
+| 🐍 **Code** | Python · Bash · Swift |
+| 🧠 **Local AI** | llama.cpp · whisper.cpp · MCP · SQLite search |
 
-🎓 Mechanical engineering degree &nbsp;·&nbsp; ☸️ CKA &nbsp;·&nbsp; ☸️ CKAD
+### 🎓 Papers on the wall
+
+- Certified Kubernetes Administrator (**CKA**)
+- Certified Kubernetes Application Developer (**CKAD**)
+- AWS Certified Solutions Architect – Associate
+- HashiCorp Certified: Terraform Associate (003)
+- Bachelor of Engineering in Mechanical Engineering
 
 ### 💬 Say hi
 
 Found a bug, or know a better way to do something? Please open an issue. I'd really like to hear it.
+
+```text
+$ kubectl logs khan --tail=1
+thanks for reading this far :)
+```
