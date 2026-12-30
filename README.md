@@ -1,14 +1,13 @@
 ```text
-██╗  ██╗██╗  ██╗ █████╗ ███╗   ██╗
-██║ ██╔╝██║  ██║██╔══██╗████╗  ██║
-█████╔╝ ███████║███████║██╔██╗ ██║
-██╔═██╗ ██╔══██║██╔══██║██║╚██╗██║
-██║  ██╗██║  ██║██║  ██║██║ ╚████║
-╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
+ _    _
+| | _| |__   __ _ _ __
+| |/ / '_ \ / _` | '_ \
+|   <| | | | (_| | | | |
+|_|\_\_| |_|\__,_|_| |_|
 
 $ kubectl get khan
-NAME   STATUS    ROLE                   RESTARTS
-khan   Running   still-learning         a few
+NAME   STATUS    ROLE             RESTARTS
+khan   Running   still-learning   a few
 ```
 
 Hey, thanks for stopping by 👋
