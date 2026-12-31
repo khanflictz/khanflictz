@@ -94,7 +94,40 @@ It opens most audio and video files, and saves to PDF, Word, text or subtitles.
 
 <br>
 
-🌱 **Coming next:** a local chat app, a live transcription demo, and a small iOS workout app.
+```text
+           _  _    _           _
+  ___ __ _| || |  | |__    ___| | _ __    ___  _ __
+ / __/ _` | || |  | '_ \  / _ \ || '_ \  / _ \| '__|
+| (_| (_| | || |  | | | ||  __/ || |_) ||  __/| |
+ \___\__,_|_||_|  |_| |_| \___|_|| .__/  \___||_|
+                                 |_|
+
+  "um... let me check"  ->  a line you can use
+```
+
+### 📞 [Call Helper](https://github.com/khanflictz/realtime-conversation-ai): for when it's suddenly your turn to talk
+
+You're on a support call. You're listening, typing, and looking something up, and then it goes quiet, because everyone is waiting for you.
+
+Call Helper writes down both sides while people talk, and shows one short line you could say next.
+
+<img src="images/call.png" alt="A demo call with captions on the left and a suggested line on the right" width="100%">
+
+**What it does**
+
+- 👂 **Live captions**, while people are still talking.
+- 🗣️ **Knows who's talking:** you, them, or an honest "not sure".
+- ⚡ **Quick ideas.** In my demo call, the first word showed up about 0.6 seconds after the other person stopped (the middle result).
+- 📝 **A summary and to-dos** when the call ends.
+- 🧹 **Forgets the call.** No sound and no words are saved.
+
+**The fun part to build:** it starts writing at the first tiny pause, and throws the draft away if the person keeps going. It still mishears spoken numbers, so please don't let it order your pizza.
+
+<sub>Both voices in the demo are computer voices. On a real call, ask everyone first.</sub>
+
+<br>
+
+🌱 **Coming next:** a local chat app and a small iOS workout app.
 
 None of these are perfect, so each project has an honest list of what it can't do yet.
 
@@ -121,7 +154,7 @@ None of these are perfect, so each project has an honest list of what it can't d
 | 🔐 **Security** | Trivy · SonarQube · GuardDuty · AWS Config · HashiCorp Vault · Gitleaks · CodeQL |
 | 📈 **Monitoring** | Prometheus · Grafana · OpenTelemetry · CloudWatch · ELK · Splunk |
 | 🐍 **Code** | Python · Bash · Swift |
-| 🧠 **Local AI** | llama.cpp · whisper.cpp · MCP · SQLite search |
+| 🧠 **Local AI** | llama.cpp · whisper.cpp · Core ML · MCP · SQLite search |
 
 ### 🎓 Papers on the wall
 
