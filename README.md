@@ -127,7 +127,40 @@ Call Helper writes down both sides while people talk, and shows one short line y
 
 <br>
 
-🌱 **Coming next:** a local chat app and a small iOS workout app.
+```text
+ _                    _           _            _
+| |  ___    ___  __ _| |     ___ | |__    __ _| |_
+| | / _ \  / __|/ _` | |    / __|| '_ \  / _` | __|
+| || (_) || (__| (_| | |   | (__ | | | || (_| | |_
+|_| \___/  \___|\__,_|_|    \___||_| |_| \__,_|\__|
+
+  you -> your Mac -> you        (nobody else in the loop)
+```
+
+### 💬 [Local Chat](https://github.com/khanflictz/local-chat-ai): for questions you'd rather not send to a stranger's server
+
+A contract. A letter from the doctor. A half-finished idea you're a little shy about. You want help with it, but you don't want to upload it.
+
+Local Chat is a small Mac app that talks to an AI on your own computer.
+
+<img src="images/local-chat.png" alt="A chat about load balancers, answered by a model on the Mac" width="100%">
+
+**What it does**
+
+- 💻 **Runs on your Mac.** No account and no monthly bill.
+- 📎 **Reads your files:** pictures, PDFs, Word, Excel and text.
+- 🖥️ **Can borrow your PC.** If you own one with a strong graphics card, it can use a bigger model there, over a private Tailscale network.
+- 🔎 **Keeps your chats searchable**, in one folder on your Mac.
+
+**The part I like:** the model starts for your question and stops right after. You wait about two seconds more, and your laptop gets its memory back.
+
+<sub>The chats in the picture are made up. The answers are real.</sub>
+
+<br>
+
+🌱 **Coming next:** a small iOS workout app.
+
+🤖 **Brought an AI helper?** Every project has an `AGENTS.md`, a one-page guide that tells it how to set up, run and test the code.
 
 None of these are perfect, so each project has an honest list of what it can't do yet.
 
@@ -154,7 +187,7 @@ None of these are perfect, so each project has an honest list of what it can't d
 | 🔐 **Security** | Trivy · SonarQube · GuardDuty · AWS Config · HashiCorp Vault · Gitleaks · CodeQL |
 | 📈 **Monitoring** | Prometheus · Grafana · OpenTelemetry · CloudWatch · ELK · Splunk |
 | 🐍 **Code** | Python · Bash · Swift |
-| 🧠 **Local AI** | llama.cpp · whisper.cpp · Core ML · MCP · SQLite search |
+| 🧠 **Local AI** | llama.cpp · whisper.cpp · Ollama · Core ML · MCP · SQLite search |
 
 ### 🎓 Papers on the wall
 
